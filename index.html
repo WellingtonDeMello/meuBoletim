@@ -1,0 +1,198 @@
+
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MeuBoletim | Área do Aluno</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="cabecalho">
+        <a class="logo" href="#inicio">Meu<span>Boletim</span></a>
+
+        <nav>
+            <a href="#inicio">Início</a>
+            <a href="#notas">Minhas notas</a>
+            <a href="#frequencia">Frequência</a>
+        </nav>
+
+        <div class="usuario">
+            <div class="avatar">K</div>
+            <span>Kaue</span>
+        </div>
+    </header>
+
+    <main>
+
+        <section class="boas-vindas" id="inicio">
+            <div>
+                <p class="subtitulo">ÁREA DO ALUNO</p>
+                <h1>Olá, Kaue!</h1>
+                <p class="descricao">
+                    Acompanhe suas notas e sua frequência escolar em um só lugar.
+                </p>
+            </div>
+
+            <div class="ano-letivo">
+                <span>ANO LETIVO</span>
+                <strong>2026</strong>
+            </div>
+        </section>
+
+        <section class="resumo">
+
+            <article class="card">
+                <div class="card-cabecalho">
+                    <span>Média geral</span>
+                    <span class="indicador azul">NOTAS</span>
+                </div>
+                <h2>8,2</h2>
+                <p>Desempenho nas disciplinas</p>
+            </article>
+
+            <article class="card">
+                <div class="card-cabecalho">
+                    <span>Frequência</span>
+                    <span class="indicador laranja">PRESENÇA</span>
+                </div>
+                <h2>92%</h2>
+                <p>Percentual de presença</p>
+            </article>
+
+            <article class="card">
+                <div class="card-cabecalho">
+                    <span>Faltas registradas</span>
+                    <span class="indicador azul">FALTAS</span>
+                </div>
+                <h2>12</h2>
+                <p>Total de faltas no período</p>
+            </article>
+
+        </section>
+
+        <section class="painel" id="notas">
+
+            <div class="titulo-secao">
+                <h2>Minhas notas</h2>
+                <p>Consulte seu desempenho em cada disciplina.</p>
+            </div>
+
+            <div class="tabela-responsiva">
+
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Disciplina</th>
+                            <th>1º Trimestre</th>
+                            <th>2º Trimestre</th>
+                            <th>3º Trimestre</th>
+                            <th>Média</th>
+                            <th>Situação</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                        <tr>
+                            <td>Matemática</td>
+                            <td>8,0</td>
+                            <td>7,5</td>
+                            <td>9,0</td>
+                            <td>8,2</td>
+                            <td><span class="status aprovado">Aprovado</span></td>
+                        </tr>
+
+                        <tr>
+                            <td>Português</td>
+                            <td>9,0</td>
+                            <td>8,5</td>
+                            <td>8,0</td>
+                            <td>8,5</td>
+                            <td><span class="status aprovado">Aprovado</span></td>
+                        </tr>
+
+                        <tr>
+                            <td>História</td>
+                            <td>7,0</td>
+                            <td>8,0</td>
+                            <td>7,5</td>
+                            <td>7,5</td>
+                            <td><span class="status aprovado">Aprovado</span></td>
+                        </tr>
+
+                        <tr>
+                            <td>Geografia</td>
+                            <td>5,0</td>
+                            <td>6,0</td>
+                            <td>5,5</td>
+                            <td>5,5</td>
+                            <td><span class="status atencao">Atenção</span></td>
+                        </tr>
+
+                        <tr>
+                            <td>Biologia</td>
+                            <td>8,0</td>
+                            <td>9,0</td>
+                            <td>8,5</td>
+                            <td>8,5</td>
+                            <td><span class="status aprovado">Aprovado</span></td>
+                        </tr>
+                    </tbody>
+                </table>
+
+            </div>
+        </section>
+
+        <section class="painel" id="frequencia">
+
+            <div class="titulo-secao">
+                <h2>Minha frequência</h2>
+                <p>Acompanhe seu percentual de presença nas aulas.</p>
+            </div>
+
+            <div class="frequencia-box">
+
+                <div class="frequencia-cabecalho">
+                    <div>
+                        <h3>Frequência geral</h3>
+                        <p>Percentual de presença registrado no período.</p>
+                    </div>
+
+                    <strong>92%</strong>
+                </div>
+
+                <div class="barra">
+                    <div class="progresso"></div>
+                </div>
+
+                <div class="legenda">
+                    <span>92% de presença</span>
+                    <span>8% de ausência</span>
+                </div>
+
+            </div>
+        </section>
+
+        <section class="aviso">
+
+            <div class="aviso-marca">!</div>
+
+            <div>
+                <h3>Atenção ao seu desempenho</h3>
+                <p>
+                    Você possui uma média abaixo do esperado em Geografia.
+                    Acompanhe sua evolução e procure melhorar seu resultado.
+                </p>
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>MeuBoletim © 2026 — Sistema de acompanhamento escolar</p>
+    </footer>
+
+</body>
+</html>
